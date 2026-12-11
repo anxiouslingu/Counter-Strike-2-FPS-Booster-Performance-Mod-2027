@@ -95,3 +95,4 @@ Community forum: https://gamex-fps-booster.forumotion.com/f6-cs2-fps-booster
 ## Keywords
 
 *cs2 fps booster, counter-strike 2 fps boost, cs2 performance mod, cs2 optimization, cs2 mod, cs2 mods, fps booster, performance mod*
+ 
